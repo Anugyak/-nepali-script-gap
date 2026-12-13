@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: "nepali-script-gap: how four open LLMs read Nepali in three written forms"
+message: "If you use this dataset or these results, please cite it."
+type: dataset
+authors:
+  - family-names: Khadka
+    given-names: Anugya
+repository-code: "https://github.com/W411-e/nepali-script-gap"
+license: CC-BY-SA-4.0
+date-released: 2026-12-14
+keywords:
+  - Nepali
+  - romanization
+  - transliteration
+  - multilingual evaluation
+  - low-resource languages
+  - Belebele
+references:
+  - type: article
+    title: "The Belebele Benchmark: a Parallel Reading Comprehension Dataset in 122 Language Variants"
+    authors:
+      - family-names: Bandarkar
+        given-names: Lucas
+    year: 2024
+    collection-title: "Proceedings of ACL 2024"

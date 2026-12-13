@@ -1,0 +1,30 @@
+model,hypothesis,verdict,evidence
+Qwen2.5-1.5B-Instruct,H1,refuted,"eng-deva +45.5 pts [+41.4, +49.5]; deva-latn +2.0 pts [-2.5, +6.0]"
+Qwen2.5-1.5B-Instruct,H2,refuted,across-form Spearman rho=-0.20; within-form negative & p<.05 in 0/6 forms
+Qwen2.5-1.5B-Instruct,H3,supported,"natural-belebele romanized +10.9 pts [+2.1, +19.7]"
+Qwen2.5-1.5B-Instruct,H3-alt,refuted,"natural-belebele +10.9 pts [+2.1, +19.7]; deva-natural -6.7 pts [-15.0, +1.0]"
+Qwen2.5-1.5B-Instruct,H4,refuted,"romanized_belebele-romanized_noisy +0.2 pts [-1.8, +2.2]"
+Qwen2.5-1.5B-Instruct,H5,refuted,"natural_to_devanagari-natural_romanized -2.6 pts [-10.4, +5.7]"
+Qwen2.5-1.5B-Instruct,Glosses (robustness),no effect,"with-without glosses +3.6 pts [-1.6, +8.8]"
+gemma-2-2b-it,H1,supported,"eng-deva +35.1 pts [+31.5, +38.9]; deva-latn +17.6 pts [+13.6, +21.6]"
+gemma-2-2b-it,H2,refuted,across-form Spearman rho=-0.20; within-form negative & p<.05 in 0/6 forms
+gemma-2-2b-it,H3,supported,"natural-belebele romanized +9.8 pts [+1.6, +18.1]"
+gemma-2-2b-it,H3-alt,refuted,"natural-belebele +9.8 pts [+1.6, +18.1]; deva-natural +5.2 pts [-3.6, +13.0]"
+gemma-2-2b-it,H4,refuted,"romanized_belebele-romanized_noisy +0.6 pts [-1.2, +2.5]"
+gemma-2-2b-it,H5,refuted,"natural_to_devanagari-natural_romanized -3.1 pts [-10.9, +4.7]"
+gemma-2-2b-it,Glosses (robustness),no effect,"with-without glosses +2.1 pts [-3.1, +7.3]"
+Llama-3.2-3B-Instruct,H1,supported,"eng-deva +39.6 pts [+35.8, +43.5]; deva-latn +9.1 pts [+4.6, +13.3]"
+Llama-3.2-3B-Instruct,H2,refuted,across-form Spearman rho=-0.40; within-form negative & p<.05 in 0/6 forms
+Llama-3.2-3B-Instruct,H3,refuted,"natural-belebele romanized +6.2 pts [-2.6, +14.5]"
+Llama-3.2-3B-Instruct,H3-alt,refuted,"natural-belebele +6.2 pts [-2.6, +14.5]; deva-natural -0.5 pts [-8.3, +7.3]"
+Llama-3.2-3B-Instruct,H4,refuted,"romanized_belebele-romanized_noisy -0.4 pts [-2.6, +1.8]"
+Llama-3.2-3B-Instruct,H5,refuted,"natural_to_devanagari-natural_romanized -3.1 pts [-10.9, +4.7]"
+Llama-3.2-3B-Instruct,Glosses (robustness),glosses matter,"with-without glosses +5.7 pts [+1.0, +10.4]"
+Qwen2.5-7B-Instruct,H1,supported,"eng-deva +42.8 pts [+39.1, +46.5]; deva-latn +13.0 pts [+9.1, +16.9]"
+Qwen2.5-7B-Instruct,H2,refuted,across-form Spearman rho=-0.20; within-form negative & p<.05 in 0/6 forms
+Qwen2.5-7B-Instruct,H3,supported,"natural-belebele romanized +18.7 pts [+10.4, +26.9]"
+Qwen2.5-7B-Instruct,H3-alt,refuted,"natural-belebele +18.7 pts [+10.4, +26.9]; deva-natural -6.2 pts [-14.5, +2.1]"
+Qwen2.5-7B-Instruct,H4,refuted,"romanized_belebele-romanized_noisy +1.1 pts [-1.1, +3.3]"
+Qwen2.5-7B-Instruct,H5,refuted,"natural_to_devanagari-natural_romanized -4.7 pts [-11.9, +3.1]"
+Qwen2.5-7B-Instruct,Glosses (robustness),no effect,"with-without glosses +5.2 pts [+0.0, +10.4]"
+Qwen 1.5B -> 7B,H6,supported,"gain(english) - gain(romanized_belebele) +8.2 pts [+3.6, +13.2]; gain(devanagari) - gain(romanized_belebele) +11.0 pts [+5.6, +16.6]"

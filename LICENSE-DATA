@@ -1,0 +1,23 @@
+Licence for the data in this repository
+=======================================
+
+This covers data/human_filled.csv and everything under results/.
+The code (notebooks/, scripts/) is MIT licensed instead; see LICENSE.
+
+These files are released under Creative Commons Attribution-ShareAlike 4.0
+International (CC BY-SA 4.0): https://creativecommons.org/licenses/by-sa/4.0/
+
+Why share-alike: the questions are rewritten from Belebele, which Meta released
+under CC BY-SA 4.0. Share-alike carries forward, so anything built on this data
+has to use the same licence.
+
+  Belebele (Bandarkar et al., ACL 2024)
+  https://huggingface.co/datasets/facebook/belebele
+  CC BY-SA 4.0
+
+The Romanized Nepali in the natural_* columns was written by Anugya Khadka.
+The English and Devanagari columns come from Belebele unchanged. The files under
+results/ are model predictions over both, so the same licence applies to them.
+
+Attribute as: Anugya Khadka, nepali-script-gap (2026), derived from Belebele
+(Bandarkar et al., 2024), CC BY-SA 4.0.

@@ -1,0 +1,5 @@
+model,english,devanagari,romanized_belebele,natural_romanized,natural_no_gloss,natural_to_devanagari
+Llama-3.2-3B-Instruct,86.5,42.5,36.8,43.0,37.3,39.9
+Qwen2.5-1.5B-Instruct,79.3,36.3,32.1,43.0,39.4,40.4
+Qwen2.5-7B-Instruct,93.3,46.6,34.2,52.8,47.7,48.2
+gemma-2-2b-it,82.4,45.6,30.6,40.4,38.3,37.3

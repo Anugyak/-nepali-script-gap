@@ -1,0 +1,9 @@
+kind,what,n,value,ci_low,ci_high
+gain,english,800,0.11625,0.09125,0.1425
+gain,devanagari,800,0.14375,0.10125,0.185
+gain,romanized_belebele,800,0.03375,-0.00625,0.0725
+gain,romanized_noisy,800,0.025,-0.015,0.0625
+diff_in_gain,gain(english) - gain(romanized_belebele),800,0.0825,0.03625,0.1325
+diff_in_gain,gain(english) - gain(romanized_noisy),800,0.09125,0.04625,0.14
+diff_in_gain,gain(devanagari) - gain(romanized_belebele),800,0.11,0.05625,0.16628124999999983
+diff_in_gain,gain(devanagari) - gain(romanized_noisy),800,0.11875,0.06246875,0.17375

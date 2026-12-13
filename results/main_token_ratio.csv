@@ -1,0 +1,5 @@
+model,devanagari,english,romanized_belebele,romanized_noisy
+Llama-3.2-3B-Instruct,2.59,1.0,1.88,1.86
+Qwen2.5-1.5B-Instruct,4.44,1.0,1.88,1.86
+Qwen2.5-7B-Instruct,4.44,1.0,1.88,1.86
+gemma-2-2b-it,2.12,1.0,1.69,1.67

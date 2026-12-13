@@ -1,0 +1,6 @@
+{
+ "Qwen/Qwen2.5-1.5B-Instruct": "t1_proposal",
+ "google/gemma-2-2b-it": "t0_notebook",
+ "meta-llama/Llama-3.2-3B-Instruct": "t0_notebook",
+ "Qwen/Qwen2.5-7B-Instruct": "t2_instruction_last"
+}
